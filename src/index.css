@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  width: 100%;
+}
+
+@font-face {
+  font-family: 'Conthrax';
+  src: url('./assets/fonts/Conthrax-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Default font for entire website */
+
+
+/* Conthrax font only for headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.hero-title,
+.section-title,
+.page-title,
+.card-title {
+  font-family: 'Conthrax', sans-serif !important;
+}
+
+p {
+  font-family: 'Roboto', sans-serif !important;
+}
+
+.card_bg {
+  background-color: #083418e6 !important;
+}
+
+.text-dark {
+  color: #083418e6 !important;
+}
+
+.bg_dark {
+  background-color: #000 !important;
+}
